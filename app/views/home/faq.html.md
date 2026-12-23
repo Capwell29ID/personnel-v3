@@ -80,4 +80,5 @@ events. In public play you may pick any class you want.
 
 ### After BCT
 
-For questions after BCT, message your squad leader.
+For questions and answers after BCT, reference our recruit's handbook, [FM 21-100](https://forums.29th.org/t/fm-21-20-recruits-handbook/14051) 
+which contains all the information you'll need, or message your squad leadership so they can assist you.
